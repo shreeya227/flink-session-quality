@@ -49,6 +49,19 @@
             <version>${jackson.version}</version>
         </dependency>
 
+        <!-- The Kafka connector marks connector-base as provided, so it must be declared here. -->
+        <dependency>
+            <groupId>org.apache.flink</groupId>
+            <artifactId>flink-connector-base</artifactId>
+            <version>${flink.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-api</artifactId>
+            <version>1.7.36</version>
+            <scope>provided</scope>
+        </dependency>
+
         <!-- Logging for local runs and tests. -->
         <dependency>
             <groupId>org.apache.logging.log4j</groupId>
